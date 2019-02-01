@@ -11,3 +11,4 @@
     1. theWord Bible Software (for Windows)
     1. MySword Bible App (for Android)
     1. MacSword (for MAC)
+
